@@ -1,1 +1,1 @@
-Learning Generalizable Feature Fields for Mobile Manipulation(https://geff-b1.github.io/)
+**[Learning Generalizable Feature Fields for Mobile Manipulation](https://geff-b1.github.io/)**
