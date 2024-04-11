@@ -1,1 +1,1 @@
-**oboGen: Towards Unleashing Infinite Data for Automated Robot Learning via Generative Simulation[https://robogen-ai.github.io/]**
+**[roboGen: Towards Unleashing Infinite Data for Automated Robot Learning via Generative Simulation](https://robogen-ai.github.io/)**
