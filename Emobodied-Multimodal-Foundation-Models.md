@@ -1,1 +1,1 @@
-**[3D Vision-Language-Action Generative World Model](https://vis-www.cs.umass.edu/3dvla/)**
+- [3D Vision-Language-Action Generative World Model](https://vis-www.cs.umass.edu/3dvla/)**
