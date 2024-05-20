@@ -1,6 +1,7 @@
 ### Simulators
 
 ### Datasets
+- [DOZE: A Dataset for Open-Vocabulary Zero-Shot Object Navigation in Dynamic Environments](https://arxiv.org/abs/2402.19007)
 
 ### Benchmarks
 - [RLBench: The Robot Learning Benchmark & Learning Environment](https://sites.google.com/view/rlbench)
