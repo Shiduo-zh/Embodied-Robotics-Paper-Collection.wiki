@@ -1,1 +1,1 @@
-example
+- [Fine-Tuning Large Vision-Language Models as Decision-Making Agents via Reinforcement Learning](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=8R35rCwAAAAJ&sortby=pubdate&citation_for_view=8R35rCwAAAAJ:yaBp1wUtcLsC)
