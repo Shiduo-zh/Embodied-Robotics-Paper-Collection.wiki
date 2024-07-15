@@ -1,3 +1,6 @@
 - [3D Vision-Language-Action Generative World Model](https://vis-www.cs.umass.edu/3dvla/)
 - [Vision-Language Foundation Models as Effective Robot Imitators](https://arxiv.org/abs/2311.01378)
 - [EmbodiedGPT: Vision-Language Pre-Training via Embodied Chain of Thought](https://arxiv.org/abs/2305.15021)
+- [RT2: Vision-Language-Action Models](https://robotics-transformer2.github.io/)
+- [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213)
+- [OpenVLA: An Open-Source Vision-Language-Action Model](https://arxiv.org/pdf/2406.09246)
