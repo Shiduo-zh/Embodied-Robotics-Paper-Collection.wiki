@@ -5,4 +5,4 @@
 - [RT2: Vision-Language-Action Models](https://robotics-transformer2.github.io/)
 - [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213)
 - [OpenVLA: An Open-Source Vision-Language-Action Model](https://arxiv.org/pdf/2406.09246)
-- [LLaRA: Supercharging Robot Learning Data for Vision-Language Policy(https://www.semanticscholar.org/paper/113623b0bfffa1b00650d2b42236a8a1a05ceeae)
+- [LLaRA: Supercharging Robot Learning Data for Vision-Language Policy](https://www.semanticscholar.org/paper/113623b0bfffa1b00650d2b42236a8a1a05ceeae)
