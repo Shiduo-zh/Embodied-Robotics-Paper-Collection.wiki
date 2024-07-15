@@ -1,4 +1,5 @@
 - [3D Vision-Language-Action Generative World Model](https://vis-www.cs.umass.edu/3dvla/)
+- [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](https://arxiv.org/abs/2204.01691)
 - [Vision-Language Foundation Models as Effective Robot Imitators](https://arxiv.org/abs/2311.01378)
 - [EmbodiedGPT: Vision-Language Pre-Training via Embodied Chain of Thought](https://arxiv.org/abs/2305.15021)
 - [RT2: Vision-Language-Action Models](https://robotics-transformer2.github.io/)
